@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils'
 import Link from 'next/link'
 import React from 'react'
 
-interface TextProps extends React.HTMLAttributes<HTMLParagraphElement> {}
+type TextProps = React.HTMLAttributes<HTMLParagraphElement>
 
 export function Text({ className, ...props }: TextProps) {
   return (
@@ -33,7 +33,7 @@ export function TextLink({ className, href, ...props }: TextLinkProps) {
   )
 }
 
-interface StrongProps extends React.HTMLAttributes<HTMLElement> {}
+type StrongProps = React.HTMLAttributes<HTMLElement>
 
 export function Strong({ className, ...props }: StrongProps) {
   return (

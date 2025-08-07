@@ -12,11 +12,15 @@ interface BlogCardProps {
 const BlogCard = ({ img, title, desc }: BlogCardProps) => {
   return (
     <div className='w-full bg-blue-400/5 rounded-xl overflow-hidden'>
+        {img && (
         <Image 
-        src="/admar/espiritual.png" 
-        alt=""
-        className='w-full aspect-video object-cover'
+          src={img}
+          alt={title}
+          width={800}
+          height={450}
+          className="w-full aspect-video object-cover"
         />
+      )}
         <div className="p-3 space-y-4">
         <div className="space-y-2">
             <Link href='/blogs' className='text-xl text-neutral-700 font-semibold'>

@@ -1,5 +1,6 @@
 import { Disclosure, DisclosureButton, DisclosurePanel, Menu, MenuButton, MenuItem, MenuItems } from '@headlessui/react'
 import { Bars3Icon, BellIcon, XMarkIcon } from '@heroicons/react/24/outline'
+import Image from 'next/image'
 
 const user = {
   name: 'Tom Cook',
@@ -41,9 +42,11 @@ export default function AdminPanel() {
             <div className="flex h-16 items-center justify-between">
               <div className="flex items-center">
                 <div className="shrink-0">
-                  <img
+                  <Image
                     alt="Logo Admar Homecare Professional"
                     src="/admar/logo.png"
+                    width="40" // equivalente a h-10
+                    height="40"
                     className="h-10 w-auto"
                   />
                 </div>

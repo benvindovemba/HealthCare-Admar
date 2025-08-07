@@ -5,9 +5,9 @@ import { redirect } from 'next/navigation'
 import { api } from '@/services/api'
 import { cookies } from 'next/headers'
 
-const ADMIN_EMAIL = 'admin@admin.com';
+/* const ADMIN_EMAIL = 'admin@admin.com';
 const ADMIN_PASSWORD = '123456';
-const JWT_SECRET = process.env.JWT_SECRET || '';
+const JWT_SECRET = process.env.JWT_SECRET || ''; */
 
 export async function handleLogin(formData: FormData) {
   const email = formData.get("email")

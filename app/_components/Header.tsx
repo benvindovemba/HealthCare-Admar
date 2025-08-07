@@ -77,9 +77,11 @@ export default function Header() {
         <div className="flex lg:flex-1">
           <Link href="/" className="-m-1.5 p-1.5">
             <span className="sr-only">Admar Homecare Professional</span>
-            <img
+            <Image
               alt="Logo Admar Homecare Professional"
               src="/admar/logo.png"
+              width="40" // equivalente a h-10
+              height="40"
               className="h-10 w-auto"
             />
           </Link>

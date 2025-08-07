@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useEffect, useState } from 'react'
-import { useForm } from 'react-hook-form'
+import { SubmitHandler, useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { toast, Toaster } from 'sonner'
@@ -44,7 +44,6 @@ const Appointment = () => {
     handleSubmit,
     reset,
     watch,
-    formState: { errors },
   } = useForm<FormData>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -63,7 +62,7 @@ const Appointment = () => {
     }
   }, [especialista, reset])
 
-  const onSubmit = async (data: FormData) => {
+  const onSubmit: SubmitHandler<FormData> = async (_) => {
     setLoading(true)
     try {
       await new Promise((resolve) => setTimeout(resolve, 1500))

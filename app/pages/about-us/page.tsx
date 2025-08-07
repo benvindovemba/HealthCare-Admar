@@ -2,10 +2,11 @@
 
 import { Button } from '@/components/ui/button'
 import { doctors } from '@/lib/doctors'
-import Image from 'next/image'
 import React from 'react'
 import CountUp from 'react-countup'
 import { useInView } from 'react-intersection-observer'
+import Image from 'next/image'
+import Link from 'next/link'
 
 export default function AboutUs () {
   const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.3 })
@@ -65,10 +66,12 @@ export default function AboutUs () {
       data-aos-delay={index * 100}
     >
       <div className="w-40 h-28 mx-auto mb-4">
-        <img
+        <Image
           src={item.img}
           alt={item.title}
-          className="w-full h-full object-cover"
+          fill
+          className="object-cover"
+          sizes="(max-width: 768px) 100vw, 33vw" // ou "100vw" para largura total
         />
       </div>
       <h3 className="text-2xl font-semibold text-gray-800 mb-3">{item.title}</h3>
@@ -112,9 +115,11 @@ export default function AboutUs () {
         data-aos-delay={index * 100}
       >
         <div className="relative w-28 h-28 mx-auto mb-4">
-          <img
-            src={member.photo || '/admar/4.png'}
+          <Image
+            src={member.photo || "/admar/4.png"}
             alt={member.name}
+            width={500} // ou outro valor adequado
+            height={500}
             className="rounded-full w-full h-full object-cover border-2 border-blue-100 group-hover:border-blue-400 transition duration-300"
           />
         </div>
@@ -156,15 +161,15 @@ export default function AboutUs () {
           <h2 className="text-2xl font-bold mb-2 text-blue-800">Não sabe por onde começar?</h2>
           <p className="text-sm text-gray-600 mb-4">Entre em contacto connosco — ajudamos a identificar os serviços ideais para o seu familiar.</p>
           <div className="flex justify-center gap-4">
-            <a href="/pages/contact">
+            <Link href="/pages/contact">
               <Button className="bg-blue-600 text-white px-5 py-2 rounded-full text-sm hover:bg-blue-700 transition">Fale Conosco</Button>
-            </a>
-            <a href="/pages/appointment">
+            </Link>
+            <Link href="/pages/appointment">
               
               <Button
               variant='secondary'   
               className="border border-blue-600 text-blue-600 px-5 py-2 rounded-full text-sm hover:bg-blue-100 transition">Agendar Avaliação Gratuita</Button>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

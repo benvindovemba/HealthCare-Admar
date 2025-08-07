@@ -8,9 +8,10 @@ import {
 } from 'react-icons/fa'
 import { FiPhone } from 'react-icons/fi' // Substituto elegante do ícone de telefone
 import { Button } from '@/components/ui/button'
+import { useFormState } from 'react-dom'
 
 export default function ContactPage() {
-  const [state, formAction] = React.useActionState(sendContactMessage, null)
+const [state, formAction] = useFormState(sendContactMessage, null)
 
   return (
     <div className="relative py-15 px-4 sm:px-8 lg:px-16 bg-gray-50 overflow-hidden">
@@ -63,8 +64,12 @@ export default function ContactPage() {
             >
               Enviar Mensagem
             </Button>
-            {state?.success && <p className="text-green-600 text-sm">{state.message}</p>}
-            {state?.error && <p className="text-red-500 text-sm">{state.error}</p>}
+              {state?.success === true && (
+                <p className="text-green-600 text-sm">{state.message}</p>
+              )}  
+              {state?.success === false && (
+                <p className="text-red-500 text-sm">{state.error}</p>
+              )}          
           </form>
         </div>
 

@@ -13,6 +13,7 @@ import {
   MapPin,
   Inbox
 } from 'lucide-react'
+import Link from 'next/link'
 
 export default function Footer () {
   const currentYear = new Date().getFullYear()
@@ -37,33 +38,33 @@ export default function Footer () {
               />
 
               <div className="flex text-gray-500 uppercase text-sm gap-2 pt-2 flex-wrap" data-aos="fade-right" data-aos-duration="3000">
-                <a href="/" className="mr-2 hover:text-gray-900">Home</a>
-                <a href="/site/about-us" className="mr-2 hover:text-gray-900">Sobre nós</a>
-                <a href="/site/service" className="mr-2 hover:text-gray-900">Serviços</a>
+                <Link href="/" className="mr-2 hover:text-gray-900">Home</Link>
+                <Link href="/site/about-us" className="mr-2 hover:text-gray-900">Sobre nós</Link>
+                <Link href="/site/service" className="mr-2 hover:text-gray-900">Serviços</Link>
               </div>
 
               <div className="flex items-center gap-3 mt-4 text-gray-600 flex-wrap" data-aos="fade-right" data-aos-duration="3000">
-                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#1877F2]">
+                <Link href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#1877F2]">
                   <Facebook className="w-5 h-5" />
-                </a>
-                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#E4405F]">
+                </Link>
+                <Link href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#E4405F]">
                   <Instagram className="w-5 h-5" />
-                </a>
-                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-black">
+                </Link>
+                <Link href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-black">
                   <FaTiktok className="w-5 h-5" />
-                </a>
-                <a href="https://wa.me/244912345678" target="_blank" rel="noopener noreferrer" className="hover:text-[#25D366]">
+                </Link>
+                <Link href="https://wa.me/244912345678" target="_blank" rel="noopener noreferrer" className="hover:text-[#25D366]">
                   <FaWhatsapp className="w-5 h-5" />
-                </a>
-                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#1DA1F2]">
+                </Link>
+                <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#1DA1F2]">
                   <Twitter className="w-5 h-5" />
-                </a>
-                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0077B5]">
+                </Link>
+                <Link href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#0077B5]">
                   <Linkedin className="w-5 h-5" />
-                </a>
-                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#FF0000]">
+                </Link>
+                <Link href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#FF0000]">
                   <Youtube className="w-5 h-5" />
-                </a>
+                </Link>
               </div>
             </div>
 

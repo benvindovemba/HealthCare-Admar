@@ -8,7 +8,6 @@ import {
   HeartPulse,
   Salad,
   Smile,
-  User,
   LucideIcon
 } from 'lucide-react'
 
