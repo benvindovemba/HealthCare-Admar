@@ -7,10 +7,10 @@ import 'aos/dist/aos.css'
 import Header from "./_components/Header";
 import Banner from "./_components/Banner";
 import SobreResumo from "./pages/about-us/resumo/page";
-import ServicePage from "./pages/service/page";
+import ServicePage from "./pages/service/ServicePageClient";
 import Testimonials from "./pages/testimonials/page";
 import Gallery from "./pages/gallery/page";
-import Appointment from "./pages/appointment/page";
+import Appointment from "./pages/appointment/AppointmentClient";
 import Footer from "./_components/Footer";
 import AdminPanel from "./admin/page";
 
