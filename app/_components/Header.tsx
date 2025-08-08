@@ -51,12 +51,12 @@ const about = [
 
 {/* ************ Services and calls to action ************** */}
 const services = [
-  { name: 'Cuidados Domiciliares', description: 'Serviços de cuidados a idosos e pessoas com mobilidade reduzida', href: '/pages/service?especialidade=Geriatria', icon: HomeModernIcon },
-  { name: 'Acompanhamento Médico', description: 'Serviços de acompanhamento médico para pacientes em casa', href: '/pages/service?especialidade=Medicina Preventiva', icon: HeartPulseIcon },
-  { name: 'Fisioterapia Geriátrica', description: 'Fisioterapia especializada para idosos', href: '/pages/service?especialidade=Fisioterapia', icon: DumbbellIcon},
-  { name: 'Apoio Psicológico', description: 'Apoio psicológico para pacientes e familiares', href: '/pages/service?especialidade=Psicologia', icon: BrainIcon },
-  { name: 'Alimentação e Nutrição', description: 'Orientação nutricional para uma vida saudável', href: '/pages/service?especialidade=Nutrição', icon: SaladIcon},
-  { name: 'Higiene e Bem - Estar', description: 'Serviços voltados para conforto e autoestima', href: '/pages/service?especialidade=Cuidador', icon: ShowerHeadIcon},
+  { name: 'Cuidados Domiciliares', description: 'Serviços de cuidados a idosos e pessoas com mobilidade reduzida', href: '/pages/service?especialista=Geriatria', icon: HomeModernIcon },
+  { name: 'Acompanhamento Médico', description: 'Serviços de acompanhamento médico para pacientes em casa', href: '/pages/service?especialista=Medicina Preventiva', icon: HeartPulseIcon },
+  { name: 'Fisioterapia Geriátrica', description: 'Fisioterapia especializada para idosos', href: '/pages/service?especialista=Fisioterapia', icon: DumbbellIcon},
+  { name: 'Apoio Psicológico', description: 'Apoio psicológico para pacientes e familiares', href: '/pages/service?especialista=Psicologia', icon: BrainIcon },
+  { name: 'Alimentação e Nutrição', description: 'Orientação nutricional para uma vida saudável', href: '/pages/service?especialista=Nutrição', icon: SaladIcon},
+  { name: 'Higiene e Bem - Estar', description: 'Serviços voltados para conforto e autoestima', href: '/pages/service?especialista=Cuidador', icon: ShowerHeadIcon},
 ]
 
 {/* ************ calls to action ************** */}

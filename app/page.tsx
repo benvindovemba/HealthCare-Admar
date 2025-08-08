@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import AOS from 'aos'
 import 'aos/dist/aos.css'
 
@@ -10,9 +10,9 @@ import SobreResumo from "./pages/about-us/resumo/page";
 import ServicePage from "./pages/service/ServicePageClient";
 import Testimonials from "./pages/testimonials/page";
 import Gallery from "./pages/gallery/page";
-import Appointment from "./pages/appointment/AppointmentClient";
 import Footer from "./_components/Footer";
 import AdminPanel from "./admin/page";
+import AppointmentSection from "./_components/AppointmentSection";
 
 
 export default function Home() {
@@ -29,12 +29,21 @@ export default function Home() {
       <Header />
       <Banner />
       <SobreResumo />
-      <ServicePage />
+
+      <Suspense fallback={<div>Carregando serviços...</div>}>
+        <ServicePage />
+      </Suspense>
+
       <Testimonials />
       <Gallery />
-      <Appointment />
+
+      <div id="agendamento">
+      <Suspense fallback={null}>
+        <AppointmentSection />
+      </Suspense>
+      </div>
+      
       <Footer />
-      <AdminPanel />
     </>
   )
 }

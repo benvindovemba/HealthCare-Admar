@@ -1,11 +1,10 @@
 'use client'
 
 import Appointment from '@/app/pages/appointment/AppointmentClient'
-import { useSearchParams } from 'next/navigation'
+import { useEspecialistaFromURL } from '@/lib/hooks/useEspecialistaFromURL'
 
-export default function AgendarPageClient () {
-  const searchParams = useSearchParams()
-  const especialista = searchParams.get('especialista')
+export default function AgendarPageClient() {
+  const especialista = useEspecialistaFromURL('especialista')
 
   return (
     <div>

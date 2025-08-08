@@ -20,7 +20,7 @@ export const services: Service[] = [
     id: '2',
     name: 'Acompanhamento Médico',
     specialty: 'Medicina Preventiva',
-    photo: '/admar/care.png',
+    photo: '/admar/acompanhamento.png',
     description: 'Acompanhamento preventivo com check-ups, rastreios e educação para a saúde visando evitar doenças antes que apareçam.',
     include: [
       'Visitas médicas e de enfermagem',
@@ -33,7 +33,7 @@ export const services: Service[] = [
     id: '3',
     name: 'Fisioterapia Geriátrica',
     specialty: 'Fisioterapia',
-    photo: '/admar/care.png',
+    photo: '/admar/fisioterapia.png',
     description: 'Tratamentos focados na reabilitação física, prevenção de quedas, alívio de dores e melhoria da mobilidade, sempre adaptados à condição do idoso.',
     include: [
       'Reabilitação pós-cirúrgica ou AVC',
@@ -46,7 +46,7 @@ export const services: Service[] = [
     id: '4',
     name: 'Apoio Psicológico',
     specialty: 'Psicologia',
-    photo: '/admar/care.png',
+    photo: '/admar/psico.png',
     description: 'Atendimento psicológico individualizado para idosos e apoio emocional às famílias, promovendo bem-estar, escuta ativa e suporte em momentos delicados.',
     include: [
       'Sessões presenciais ou online',
@@ -59,7 +59,7 @@ export const services: Service[] = [
     id: '5',
     name: 'Alimentação e Nutrição',
     specialty: 'Nutrição',
-    photo: '/admar/care.png',
+    photo: '/admar/comida.png',
     description: 'Planos alimentares personalizados, orientados por nutricionistas especializados em saúde do idoso e condições específicas como diabetes ou hipertensão.',
     include: [
       'Avaliação nutricional completa',
@@ -72,7 +72,7 @@ export const services: Service[] = [
     id: '6',
     name: 'Higiene e Bem - Estar',
     specialty: 'Cuidador',
-    photo: '/admar/care.png',
+    photo: '/admar/higiene.png',
     description: 'Serviços voltados para conforto e autoestima.',
     include: [
       'Banhos assistidos',

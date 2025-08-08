@@ -13,9 +13,9 @@ import {
   UserIcon
 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { useSearchParams } from 'next/navigation'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
 import Image from 'next/image'
+import { useEspecialistaFromURL } from '@/lib/hooks/useEspecialistaFromURL'
 
 const formSchema = z.object({
   name: z.string().min(3),
@@ -35,8 +35,7 @@ const formSchema = z.object({
 type FormData = z.infer<typeof formSchema>
 
 const Appointment = () => {
-  const searchParams = useSearchParams()
-  const especialista = searchParams.get('especialista')
+  const especialista = useEspecialistaFromURL('especialista')
   const [loading, setLoading] = useState(false)
 
   const {

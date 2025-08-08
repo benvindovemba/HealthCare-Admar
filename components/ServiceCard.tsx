@@ -1,6 +1,8 @@
 'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { getIconForSpecialty } from '@/lib/getIconForSpecialty'
 import { Service } from '@/types/service'
 
@@ -11,6 +13,8 @@ interface Props {
 
 export function ServiceCard({ service, onSelect }: Props) {
   const Icon = getIconForSpecialty(service.specialty)
+  const pathname = usePathname()
+  const isServicePage = pathname === '/pages/service'
 
   return (
     <div
@@ -39,12 +43,23 @@ export function ServiceCard({ service, onSelect }: Props) {
       </p>
 
       {/* Botão */}
-      <button
-        onClick={() => onSelect(service)}
-        className="mt-auto bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-6 py-2 rounded-full transition-all w-full max-w-[220px]"
-      >
-        Ver Detalhes
-      </button>
+      {isServicePage ? (
+        // Se estiver na página de serviços → abre modal
+        <button
+          onClick={() => onSelect(service)}
+          className="mt-auto bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-6 py-2 rounded-full transition-all w-full max-w-[220px]"
+        >
+          Ver Detalhes
+        </button>
+      ) : (
+        // Se estiver fora da página de serviços → link com filtro
+        <Link
+          href={`/pages/service?especialista=${encodeURIComponent(service.specialty)}#nossos-servicos`}
+          className="mt-auto bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-6 py-2 rounded-full transition-all w-full max-w-[220px] text-center"
+        >
+          Ver Detalhes
+        </Link>
+      )}
     </div>
   )
 }
